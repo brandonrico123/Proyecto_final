@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>VetLiga - Liga</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="liga">
+    <header class="encabezado">
+        <h1>VetLiga Deportiva</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="liga.html">Liga</a>
+            <a href="registro.html">Registro</a>
+            <a href="login.html">Login</a>
+            <button id="btnCerrarSesion" type="button">Cerrar sesion</button>
+            <span id="nombreUsuarioNav"></span>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <!-- CLASIFICACION LIGA (API) -->
+        <section class="bloque">
+            <h2>Clasificacion La Liga (API)</h2>
+            <button id="btnCargarTabla" type="button">Cargar clasificacion</button>
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>Pos</th>
+                        <th>Equipo</th>
+                        <th>PJ</th>
+                        <th>GF</th>
+                        <th>GC</th>
+                        <th>Pts</th>
+                    </tr>
+                </thead>
+                <tbody id="tbodyClasificacion">
+                    <tr><td colspan="6">Sin datos</td></tr>
+                </tbody>
+            </table>
+            <p id="mensajeTabla"></p>
+        </section>
+
+        <!-- CATALOGO DINAMICO DE EQUIPOS (API) -->
+        <section class="bloque">
+            <h2>Equipos de la liga (catalogo)</h2>
+            <button id="btnCargarEquipos" type="button">Cargar equipos</button>
+            <div class="grid" id="contenedorEquipos"></div>
+            <p id="mensajeEquipos"></p>
+        </section>
+
+        <!-- ESTADISTICAS DE UN EQUIPO -->
+        <section class="bloque">
+            <h2>Estadisticas basicas de equipo</h2>
+            <p>Haz clic en un equipo del catalogo para ver sus datos.</p>
+            <div id="detalleEquipo">
+                <p>No hay equipo seleccionado.</p>
+            </div>
+        </section>
+
+        <!-- ZONA EXCLUSIVA PARA USUARIO REGISTRADO -->
+        <section class="bloque" id="zonaPrivada" style="display:none;">
+            <h2>Zona exclusiva del usuario</h2>
+            <p>Bienvenido, <span id="nombreUsuarioPrivado"></span></p>
+
+            <h3>Tus equipos favoritos</h3>
+            <ul id="listaFavoritos"></ul>
+
+            <p>Desde el catalogo puedes marcar equipos como favoritos.</p>
+        </section>
+
+        <!-- MENSAJE SI NO ESTA LOGUEADO -->
+        <section class="bloque" id="zonaNoPrivada">
+            <h2>Zona exclusiva bloqueada</h2>
+            <p>Inicia sesion para ver tus equipos favoritos y tu zona privada.</p>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>Sistema web deportivo de practica</p>
+    </footer>
+
+    <script src="JS/miScript.js"></script>
+</body>
+</html>

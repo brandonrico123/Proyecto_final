@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>VetLiga - Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="inicio">
+    <header class="encabezado">
+        <h1>VetLiga Deportiva</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="liga.html">Liga</a>
+            <a href="registro.html">Registro</a>
+            <a href="login.html">Login</a>
+            <button id="btnCerrarSesion" type="button">Cerrar sesion</button>
+            <span id="nombreUsuarioNav"></span>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <section class="bloque">
+            <h2>Bienvenido a la pagina deportiva</h2>
+            <p>
+                Aqui podras revisar clasificaciones de liga, equipos, algunos jugadores
+                y manejar una zona privada cuando inicies sesion.
+            </p>
+        </section>
+
+        <section class="bloque">
+            <h2>Calculadora rapida de rendimiento</h2>
+            <form id="formCalculadora">
+                <label for="txtGoles">Goles anotados:</label>
+                <input type="number" id="txtGoles" min="0">
+
+                <label for="txtPartidos">Partidos jugados:</label>
+                <input type="number" id="txtPartidos" min="1">
+
+                <button type="submit">Calcular promedio</button>
+            </form>
+            <p id="resultadoPromedio"></p>
+        </section>
+
+        <!-- AQUÍ ES DONDE SE METEN LAS CARDS DESDE JS -->
+        <section class="bloque">
+            <h2>Mini catalogo de camisetas</h2>
+            <div id="listaCamisetas" class="grid"></div>
+            <p id="resumenCarrito"></p>
+        </section>
+    </main>
+
+    <footer class="pie">
+    <p>Sistema web deportivo de practica</p>
+
+    <div class="redes">
+        <a href="#" target="_blank">
+            <img src="images/facebook.png" alt="facebook">
+        </a>
+        <a href="#" target="_blank">
+            <img src="images/instagram.png" alt="instagram">
+        </a>
+        <a href="#" target="_blank">
+            <img src="images/twitter.png" alt="twitter">
+        </a>
+    </div>
+</footer>
+
+
+    <script src="JS/miScript.js"></script>
+</body>
+</html>

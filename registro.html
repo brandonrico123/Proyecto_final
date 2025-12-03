@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>VetLiga - Registro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="registro">
+    <header class="encabezado">
+        <h1>VetLiga Deportiva</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="liga.html">Liga</a>
+            <a href="registro.html">Registro</a>
+            <a href="login.html">Login</a>
+            <button id="btnCerrarSesion" type="button">Cerrar sesion</button>
+            <span id="nombreUsuarioNav"></span>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <section class="bloque">
+            <h2>Registro de usuario</h2>
+            <form id="formRegistro">
+                <label for="txtNombreRegistro">Nombre:</label>
+                <input type="text" id="txtNombreRegistro">
+
+                <label for="txtCorreoRegistro">Correo:</label>
+                <input type="email" id="txtCorreoRegistro">
+
+                <label for="txtPassRegistro">Contrasena:</label>
+                <input type="password" id="txtPassRegistro">
+
+                <button type="submit">Crear cuenta</button>
+            </form>
+            <p id="mensajeRegistro"></p>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <p>Sistema web deportivo de practica</p>
+    </footer>
+
+    <script src="JS/miScript.js"></script>
+</body>
+</html>
